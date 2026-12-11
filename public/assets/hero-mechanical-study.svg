@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720" fill="none">
+<defs><linearGradient id="bg" x1="70" y1="40" x2="810" y2="700"><stop stop-color="#263238"/><stop offset="1" stop-color="#101719"/></linearGradient><linearGradient id="metal" x1="170" y1="120" x2="690" y2="610"><stop stop-color="#d9e2dd" stop-opacity=".92"/><stop offset=".45" stop-color="#70817d" stop-opacity=".62"/><stop offset="1" stop-color="#283638" stop-opacity=".9"/></linearGradient><pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" stroke="#9eb1a8" stroke-opacity=".12"/></pattern><filter id="shadow"><feGaussianBlur stdDeviation="18"/></filter></defs>
+<rect width="900" height="720" fill="url(#bg)"/><rect width="900" height="720" fill="url(#grid)"/><ellipse cx="460" cy="565" rx="300" ry="52" fill="#000" opacity=".55" filter="url(#shadow)"/>
+<g transform="translate(95 45) rotate(-12 360 310)" stroke-linejoin="round">
+<path d="M142 262 255 148 548 122 670 224 632 432 515 546 219 566 103 454Z" fill="url(#metal)" fill-opacity=".18" stroke="#d5ff3f" stroke-opacity=".8" stroke-width="2"/>
+<path d="m255 148 26 90 267-25 122 11M281 238l-62 328m329-353 19 333m122-333-57 218-117 115-296 20" stroke="#b7c8c0" stroke-opacity=".75" stroke-width="2"/>
+<ellipse cx="405" cy="343" rx="133" ry="120" fill="#111a1c" stroke="#d5ff3f" stroke-width="3"/><ellipse cx="405" cy="343" rx="78" ry="69" fill="#263638" stroke="#c7d4ce" stroke-width="3"/><ellipse cx="405" cy="343" rx="29" ry="26" fill="#101719" stroke="#d5ff3f" stroke-width="2"/>
+<path d="M272 343h266M405 223v240M313 258l184 170m0-170L313 428" stroke="#d5ff3f" stroke-opacity=".6" stroke-dasharray="8 9"/>
+<path d="m140 262 132 81-49 111-120 0m567-230-132 80 35 110 103 0" stroke="#c4d0ca" stroke-width="3"/>
+<path d="M270 238 220 150m323 63 78-97M219 566l-45 77m454-211 77 86" stroke="#9fb1a8" stroke-width="2"/>
+</g>
+<g font-family="monospace" fill="#d5ff3f" font-size="13" letter-spacing="3"><text x="42" y="52">MECHANICAL / CAD STUDY</text><text x="42" y="680" fill="#a9b9b1">ISOMETRIC COMPONENT VISUAL · CONCEPTUAL</text></g>
+<g stroke="#d5ff3f" stroke-opacity=".55"><path d="M44 82h140M44 88h88M750 625h105M805 619v-80"/></g>
+</svg>
